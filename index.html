@@ -28,14 +28,15 @@ iframe{max-width:100%;border:0;margin-top:.6rem}
   <h2>Socials</h2>
   <a class="link" id="discord"><img class="icon" src="discord.png" alt="" onerror="this.remove()">Discord</a>
   <a class="link" id="tiktok"><img class="icon" src="tiktok.png" alt="" onerror="this.remove()">TikTok</a>
+  <a class="link" href="Esp32.html">ESP32</a>
   <iframe title="Discord server" src="https://discord.com/widget?id=1586363344573563044&theme=dark" width="350" height="500" allowtransparency="true" frameborder="0" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>
 </main>
 <script>
 // Put your own links here
 const CONFIG = {
-  serverIP: "honing.asuscomm.com:52847",
-  map: "http://honing.asuscomm.com:38214/",
-  discord: "https://discord.gg/FUp52RFQXz",
+  serverIP: "100.73.254.71:52847",
+  map: "http://100.73.254.71:38214/",
+  discord: "https://discord.gg/Jk6nUWwmqD",
   tiktok: "https://www.tiktok.com/@furry.nyrox"
   // For more socials, add one here and a matching <a id="name"> above
 };
@@ -50,11 +51,6 @@ btn.onclick = () => {
   navigator.clipboard.writeText(CONFIG.serverIP)
     .then(() => btn.lastChild.textContent = "Copied " + CONFIG.serverIP, show);
 };
-// Use the invite from your Discord widget, if it has one
-fetch("https://discord.com/api/guilds/1586363344573563044/widget.json")
-  .then(r => r.json())
-  .then(w => { if (w.instant_invite) document.getElementById("discord").href = w.instant_invite; })
-  .catch(() => {});
 </script>
 </body>
 </html>
